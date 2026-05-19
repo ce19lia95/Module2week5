@@ -1,0 +1,30 @@
+[
+  {
+    "id": 1,
+    "name": "Alice",
+    "email": "alice@example.com",
+    "age": 28,
+    "department": "Engineering"
+  },
+  {
+    "id": 2,
+    "name": "Bob",
+    "email": "bob@example.com",
+    "age": 34,
+    "department": "Marketing"
+  },
+  {
+    "id": 3,
+    "name": "Carol",
+    "email": "carol@example.com",
+    "age": 26,
+    "department": "Sales"
+  },
+  {
+    "id": 4,
+    "name": "David",
+    "email": "david@example.com",
+    "age": 31,
+    "department": "Engineering"
+  }
+]

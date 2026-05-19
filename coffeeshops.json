@@ -1,0 +1,34 @@
+[
+  {
+    "id": 1,
+    "name": "Brew Haven",
+    "location": "Downtown",
+    "rating": 4.8,
+    "openingHour": "06:00",
+    "closingHour": "22:00"
+  },
+  {
+    "id": 2,
+    "name": "Espresso Express",
+    "location": "Central Mall",
+    "rating": 4.5,
+    "openingHour": "07:00",
+    "closingHour": "21:00"
+  },
+  {
+    "id": 3,
+    "name": "The Daily Grind",
+    "location": "University District",
+    "rating": 4.7,
+    "openingHour": "05:30",
+    "closingHour": "23:00"
+  },
+  {
+    "id": 4,
+    "name": "Coffee Corner",
+    "location": "Riverside",
+    "rating": 4.6,
+    "openingHour": "06:30",
+    "closingHour": "20:00"
+  }
+]
